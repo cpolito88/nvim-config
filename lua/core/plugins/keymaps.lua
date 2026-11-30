@@ -103,3 +103,17 @@ map("n", "<leader>dv", "<cmd>CodeDiff<cr>", { desc = "Diff view (modifiche local
 map("n", "<leader>dh", "<cmd>CodeDiff history %<cr>", { desc = "History del file" })
 map("n", "<leader>dH", "<cmd>CodeDiff history<cr>", { desc = "History del repo" })
 map("x", "<leader>dh", ":CodeDiff history<cr>", { desc = "History delle righe selezionate" })
+
+-- Claude Code (claudecode.nvim)
+map("n", "<leader>ab", "<cmd>ClaudeCodeAdd %<cr>", { desc = "Aggiungi buffer al contesto di Claude" })
+map("x", "<leader>as", "<cmd>ClaudeCodeSend<cr>", { desc = "Invia selezione a Claude" })
+map("n", "<leader>aa", "<cmd>ClaudeCodeDiffAccept<cr>", { desc = "Accetta diff di Claude" })
+map("n", "<leader>ad", "<cmd>ClaudeCodeDiffDeny<cr>", { desc = "Rifiuta diff di Claude" })
+map("n", "<leader>aD", "<cmd>ClaudeCodeCloseAllDiffs<cr>", { desc = "Chiudi tutti i diff di Claude" })
+map("n", "<leader>ai", "<cmd>ClaudeCodeStatus<cr>", { desc = "Stato connessione Claude" })
+vim.api.nvim_create_autocmd("FileType", {
+	pattern = { "oil", "snacks_picker_list" },
+	callback = function(ev)
+		map({ "n", "x" }, "<leader>as", "<cmd>ClaudeCodeTreeAdd<cr>", { buffer = ev.buf, desc = "Aggiungi file a Claude" })
+	end,
+})

@@ -67,6 +67,16 @@ require("lualine").setup({
 						and not require("copilot.client").is_disabled()
 				end,
 			},
+			{
+				function()
+					return "󰚩 Claude"
+				end,
+				cond = function()
+					local ok, cc = pcall(require, "claudecode")
+					return ok and cc.is_claude_connected()
+				end,
+				color = "DiagnosticOk",
+			},
 			"diff",
 			"filetype",
 		},
@@ -101,6 +111,7 @@ require("tiny-cmdline").setup({
 
 require("which-key").setup({ preset = "helix", delay = 400 })
 require("which-key").add({
+	{ "<leader>a", group = "Claude Code" },
 	{ "<leader>b", group = "buffer" },
 	{ "<leader>c", group = "code" },
 	{ "<leader>d", group = "diff" },

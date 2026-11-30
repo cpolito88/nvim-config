@@ -21,3 +21,12 @@ require("copilot").setup({
 		gitcommit = true,
 	},
 })
+
+-- Claude Code come "IDE": Claude gira in uno split di Ghostty (non dentro Neovim,
+-- così :restart non lo chiude). Nel terminale: `claude` poi `/ide` per collegarsi.
+-- Claude vede file/selezione correnti e propone le modifiche come diff in Neovim.
+require("claudecode").setup({
+	terminal = { provider = "none" },
+	track_selection = true,
+	diff_opts = { layout = "vertical", open_in_new_tab = false },
+})

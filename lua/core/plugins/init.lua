@@ -47,6 +47,7 @@ vim.pack.add({
 	gh("linrongbin16/gitlinker.nvim"),
 	-- AI
 	gh("zbirenbaum/copilot.lua"),
+	gh("coder/claudecode.nvim"),
 }, { confirm = false })
 
 require("core.plugins.ui")
