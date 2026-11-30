@@ -16,7 +16,7 @@ It is inspired by [Effective Neovim setup for agentic coding towards 2027](https
 
 | Area | Plugins |
 |---|---|
-| UI | solarized-osaka (vivid, transparent), mini.icons, lualine, incline, which-key, todo-comments, nvim-highlight-colors |
+| UI | onedark.nvim (Atom One Dark, transparent), mini.icons, lualine, incline, which-key, todo-comments, nvim-highlight-colors |
 | Picker / notifications / lazygit | snacks.nvim |
 | File explorer | oil.nvim |
 | Syntax | nvim-treesitter (`main` branch) |

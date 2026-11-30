@@ -1,10 +1,12 @@
 -- Colorscheme
-require("solarized-osaka").setup({
-	style = "vivid",
+-- Colorscheme: Atom One Dark. Sfondo trasparente per usare quello di Ghostty (One Double Dark + opacità)
+require("onedark").setup({
+	style = "dark",
 	transparent = true,
-	styles = { sidebars = "transparent", floats = "transparent" },
+	lualine = { transparent = true },
+	diagnostics = { darker = true, background = true },
 })
-vim.cmd.colorscheme("solarized-osaka")
+require("onedark").load()
 
 -- Icone (fa anche da sostituto di nvim-web-devicons)
 require("mini.icons").setup()

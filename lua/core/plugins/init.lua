@@ -18,7 +18,7 @@ vim.api.nvim_create_autocmd("PackChanged", {
 
 vim.pack.add({
 	-- UI
-	gh("craftzdog/solarized-osaka.nvim"),
+	gh("navarasu/onedark.nvim"),
 	gh("nvim-mini/mini.icons"),
 	gh("folke/snacks.nvim"),
 	gh("nvim-lualine/lualine.nvim"),
